@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "thinkingevo",
+  "version": "1.0.0",
+  "description": "Evidence-driven, bounded evolutionary iteration skill: baseline, reflect, improve, verify, and carry results forward for configurable rounds. Composes with ThinkingCNX and ThinkingAR.",
+  "repository": "https://github.com/funggier/ThinkingEVO",
+  "license": "MIT",
+  "author": {
+    "name": "funggier"
+  },
+  "keywords": [
+    "iterative-improvement",
+    "evolutionary-iteration",
+    "reflection",
+    "ThinkingCNX",
+    "ThinkingAR"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ThinkingEVO",
+        "shortDescription": "Iterative improvement cycles",
+        "longDescription": "Improve an answer, design or implementation by iterating from a baseline through evidence-based critique, change, verification and regression checks. Defaults to three refinement cycles and works with ThinkingCNX and ThinkingAR.",
+        "developerName": "funggier",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "Use ThinkingEVO to create a baseline, run three evidence-based improvement cycles, verify each result, and present the final version with a short evolution summary."
+      }
+    }
+  }
+}

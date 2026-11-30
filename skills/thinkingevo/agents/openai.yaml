@@ -1,0 +1,6 @@
+interface:
+  display_name: ThinkingEVO
+  short_description: Iterative improvement cycles
+  default_prompt: "Use ThinkingEVO with a baseline and three evidence-based refinement cycles; compare each revision and verify the final result."
+policy:
+  allow_implicit_invocation: true
